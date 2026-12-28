@@ -1,0 +1,125 @@
+# Rampart Vigilance Publishing LLC
+
+> Rampart Vigilance Publishing LLC (Texas LLC #805847716) is a veteran-owned company based in Ingram, Texas. This file describes only Rampart Vigilance Publishing LLC and its own businesses.
+
+- Website: https://rampartvigilancepublishing.com/
+- RVP Venture Studio: https://rampartvigilancepublishing.com/ventures.html
+- RVP Venture Studio full remote build-out intake: https://rampartvigilancepublishing.com/intake.html
+- Address: 610 Highway 39, Unit B, Ingram, TX 78025
+- Phone: (210) 452-5413
+- Email: info@rampartvigilancepublishing.com
+- Service area: Texas Hill Country, plus remote clients via webcam or phone.
+
+## Division 1 — RVP Technologies
+
+- [CypressBound](https://cypressbound.com): Active cloud-native POS and inventory software for independent new and used bookstores, built and battle-tested inside The Printed Page, covering ISBN scanning, used-book trade-ins, in-store and online payments, gift cards, pricing, reordering, and accounting exports. Locked Founder pricing: $49/month or $499/year.
+- Vigilstone — **Coming Q3 2027**: https://rampartvigilancepublishing.com/vigilstone/ — Vigilstone is software from Rampart Vigilance Publishing LLC built for licensed Private Investigation (PI) agencies, Case Management, and Search & Rescue (SAR) teams. Coming soon, Q3 2027.
+  - Overview: Coming soon, Q3 2027, Vigilstone is planned as an iPhone (iOS) app and a web app from Rampart Vigilance Publishing LLC, with Android & Desktop apps planned, to help licensed Private Investigation (PI) agencies, Case Management, and Search & Rescue (SAR) teams organize field records and coordinate their work. Each organization is planned to see only its own data. Vigilstone is not yet available and is not an emergency service.
+  - Owner: Vigilstone is software from RVP Technologies, owned by Rampart Vigilance Publishing LLC (TX SOS File #805847716).
+  - Planned features: field records with a SHA-256 custody trail; team rosters, check-ins, and opt-in team positions on a map.
+  - Availability and limits: version 1 is planned for iPhone (iOS), and a web app is part of the core build. Android and Desktop apps are planned and on the roadmap; they are not yet available. Coming Q3 2027.
+  - Proposed pricing tiers — Coming Q3 2027 (proposed, subject to final legal and beta validation; not available to subscribe to today):
+    - Individual: $39/month or $390/year
+    - Team: $99/month (up to 5 users), then $15 per extra user/month
+    - Volunteer Team: $199/year, plus a sponsored $0 track for verified volunteer teams
+  - Vigilstone page and early-access waitlist: https://rampartvigilancepublishing.com/vigilstone/
+  - Early-interest updates: https://rampartvigilancepublishing.com/#contact
+
+## Division 2 — RVP Venture Studio
+
+Accepting project inquiries. All Venture Studio pricing is published below, so you can see what each option costs before contacting us.
+
+[RVP Venture Studio](https://rampartvigilancepublishing.com/ventures.html) partners with new or existing businesses across Track 1 (Turnkey Business Stand-Up), Track 2 (AI Modernization & Remote Office), Monthly Retainers, and the Co-Build Option.
+
+### Track 1 — Turnkey Business Stand-Up
+
+Details: https://rampartvigilancepublishing.com/ventures.html#track-1
+
+For founders launching a new business. We help you set up the business, your brand, your website, and the tools you need to serve customers, all in your name, so you can open ready to take customers.
+
+- Launch Check: $495. A keepable launch pack: a written business launch blueprint, a locked service menu and rate card, an entity, insurance, tax, and compliance prep checklist, and a clickable draft mockup of your site. You keep the pack even if you do not buy a full build. Credited in full toward any build started within 60 days.
+- Starter: $1,950. A core brand kit, a fast mobile website of 1–3 pages, domain and Google Workspace email setup, basic Square invoicing or a payment link, Google Business Profile setup, and an owner handoff kit.
+- Turnkey Stand-Up: $4,450. Our flagship: a complete operating setup in your name. Entity, EIN, and permit prep coordination, domain and Google Workspace, a mobile website with 3–5 local city or service pages, Square booking, tap-to-pay, and quote templates, Google Business Profile, Apple Maps, and local SEO, a client-owned business phone with text-message registration, missed-call text-back, a photo and video session, and an owner handoff kit.
+- Turnkey Plus: $7,950. Everything in Turnkey Stand-Up, plus a client sales kit for outreach and review-to-referral follow-up, a client-owned AI remote office for intake and daily office work, custom intake flows, and 60 days of post-launch support.
+- Add-ons: Custom website +$1,250; Online store add-on +$750. Available as add-on builds when purchased outside a bundled Turnkey tier.
+
+### Track 2 — AI Modernization & Remote Office
+
+Details: https://rampartvigilancepublishing.com/ventures.html#track-2
+
+For existing businesses that want a better website and less routine daily work. We refresh your website and set up AI tools to handle routine work such as customer intake, follow-up, and reporting, with people reviewing the results.
+
+- AI Check: $495. An operational audit, a map of your bottlenecks, a keepable AI workflow roadmap, and a clickable workflow preview. Credited in full toward any build started within 60 days.
+- Workflow Starter: $1,950. One high-impact workflow, such as missed-call text-back and booking, or quote and invoice follow-up with a review request.
+- Modernization Build: $4,950. A multi-workflow AI back office connected to the tools you already use, such as your CRM, Square, or Google Workspace, plus a client-owned AI setup.
+- Full Modernization: $9,950. An end-to-end website refresh, your CRM and invoicing brought together, a full client-owned AI remote office, and a handoff for you and your staff.
+
+### Monthly Retainers
+
+Details: https://rampartvigilancepublishing.com/ventures.html#retainers
+
+Available for both tracks. Month-to-month, or prepay for a year and get two months free.
+
+- Care: $249/month or $2,490/year (saves $498). Our default retainer. Uptime, SSL, and form monitoring, Google Business Profile and website maintenance, backups, and up to 2 hours or 4 small content or price updates per month. Unused time does not roll over.
+- AI Remote Office: $749/month or $7,490/year (saves $1,498). A managed back office. Everything in Care, plus missed-call text-back, job qualification, booking, quote and invoice reminders, drafted review replies, a daily dispatch brief, and a weekly cash and receipt pack.
+- Studio Partner: $1,495/month or $14,950/year (saves $2,990). Everything in AI Remote Office, plus priority support, ongoing local SEO and content, monthly outreach campaigns, and a dedicated monthly studio build block.
+
+### Co-Build Option
+
+Details: https://rampartvigilancepublishing.com/ventures.html#co-build
+
+- Co-Build Option: 50% down + 8% Deferred Service Fee on gross collected revenue (net of refunds, chargebacks, Texas sales tax, and zero-margin pass-through parts) for 24 months, capped at 2× the waived half, under TX BOC § 152.052(b). RVP takes 0% equity by default. Approved case by case, with a written early buyout option.
+
+### Kickoff options
+
+Details: https://rampartvigilancepublishing.com/ventures.html#kickoff
+
+- Kick off by Webcam / Video Call, Phone Call, or In-Person Site Visit in the Texas Hill Country. Send a quick lead at https://rampartvigilancepublishing.com/ventures.html#contact, or complete the full remote build-out intake at https://rampartvigilancepublishing.com/intake.html to share details before a webcam or phone kickoff.
+
+### Additional costs
+
+- Pass-through costs for domains, hosting, software, and AI usage are billed at cost.
+
+## Division 3 — RVP Publishing & Digital
+
+- Veteran-owned, multi-author independent publishing imprint, co-owned by Aaron Tapley and Kerri Peacock.
+
+### Books & Imprint
+
+- Independent books, memoirs, and multi-author imprint publishing, including upcoming works from co-owners Aaron Tapley and Kerri Peacock.
+
+### Documentaries & Digital Media
+
+- Warrior Company: Inside the Battle of Ramadi — documentary in development.
+- After the Wall of Water: Search, Recovery, and the Hill Country — documentary in development.
+- [YouTube @RampartPub](https://www.youtube.com/@RampartPub).
+- Standalone RVP Podcast — in development.
+
+### Merchandise
+
+- Rampart Vigilance Publishing print-on-demand merchandise; storefront in preparation.
+- Stories, photographs, podcast interest, and publishing inquiries: info@rampartvigilancepublishing.com. Contributions are optional and used only with permission.
+
+## Division 4 — RVP Retail
+
+- [The Printed Page](https://www.theprintedpage-ingram.com/): “Where stories reside.” Bookstore operating as a DBA of Rampart Vigilance Publishing LLC.
+- Address: 610 Highway 39, Unit B, Ingram, TX 78025
+- Bookstore phone: (830) 367-7853
+- Hours: Tuesday–Saturday, 10 AM–5 PM CT
+- Offerings: curated used and new books, local community events, and online book sales.
+- Coffee bar: planned for the future, when funding is available.
+
+## Four Divisions
+
+- CypressBound: https://cypressbound.com/ — bookstore operations software.
+- Vigilstone: https://rampartvigilancepublishing.com/vigilstone/ — Vigilstone is software from Rampart Vigilance Publishing LLC built for licensed Private Investigation (PI) agencies, Case Management, and Search & Rescue (SAR) teams. Coming soon, Q3 2027.
+- RVP Venture Studio: https://rampartvigilancepublishing.com/ventures.html
+- RVP Venture Studio intake: https://rampartvigilancepublishing.com/intake.html
+- Publishing & Digital: https://rampartvigilancepublishing.com/#publishing
+- The Printed Page: https://www.theprintedpage-ingram.com/ — Where stories reside.
+
+## Contact
+
+- Rampart Vigilance Publishing LLC: 610 Highway 39, Unit B, Ingram, TX 78025
+- Phone: (210) 452-5413 · Email: info@rampartvigilancepublishing.com
+- The Printed Page bookstore: (830) 367-7853
